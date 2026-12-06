@@ -76,6 +76,21 @@ A failed cold solve resets that problem to +2.
 | 08 3Sum Closest | Build | | | | | | |
 | 09 Bug Hunt: Two Sum II | Bug Hunt | | | | | | |
 
+## Section 03 — Sliding Window
+
+| Lab | Tier | Status | Solved on | +2 | +7 | +21 | +60 |
+|---|---|---|---|---|---|---|---|
+| 00 Pattern Traces | Warm-up | | | | | | |
+| 01 Maximum Average Subarray I | Core | | | | | | |
+| 02 Permutation in String | Build | | | | | | |
+| 03 Longest Substring Without Repeating Characters | Build | | | | | | |
+| 04 Max Consecutive Ones III | Build | | | | | | |
+| 05 Longest Repeating Character Replacement | Build | | | | | | |
+| 06 Minimum Size Subarray Sum | Build | | | | | | |
+| 07 Minimum Window Substring | Stretch | | | | | | |
+| 08 Substring with Concatenation of All Words | Stretch | | | | | | |
+| 09 Bug Hunt: Longest Substring Without Repeating | Bug Hunt | | | | | | |
+
 ## Study log
 
 | Date | Time | What I did | Notes |
