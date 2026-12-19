@@ -12,6 +12,7 @@ A failed cold solve resets that problem to +2.
 | 01 Array / String | | | |
 | 02 Two Pointers | | | |
 | 03 Sliding Window | | | |
+| 04 Matrix | | | |
 
 ## Section 00 — Foundations
 
@@ -90,6 +91,21 @@ A failed cold solve resets that problem to +2.
 | 07 Minimum Window Substring | Stretch | | | | | | |
 | 08 Substring with Concatenation of All Words | Stretch | | | | | | |
 | 09 Bug Hunt: Longest Substring Without Repeating | Bug Hunt | | | | | | |
+
+## Section 04 — Matrix
+
+| Lab | Tier | Status | Solved on | +2 | +7 | +21 | +60 |
+|---|---|---|---|---|---|---|---|
+| 00 Pattern Traces | Warm-up | | | | | | |
+| 01 Transpose Matrix | Core | | | | | | |
+| 02 Matrix Diagonal Sum | Core | | | | | | |
+| 03 Valid Sudoku | Build | | | | | | |
+| 04 Rotate Image | Build | | | | | | |
+| 05 Spiral Matrix | Build | | | | | | |
+| 06 Spiral Matrix II | Build | | | | | | |
+| 07 Set Matrix Zeroes | Build | | | | | | |
+| 08 Game of Life | Stretch | | | | | | |
+| 09 Bug Hunt: Spiral Matrix | Bug Hunt | | | | | | |
 
 ## Study log
 
